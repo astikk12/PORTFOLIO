@@ -1,0 +1,198 @@
+/* ===== APP ===== */
+.app {
+  font-family: system-ui, sans-serif;
+  background: #f8fafc;
+  color: #111827;
+  min-height: 100vh;
+}
+
+.app.dark {
+  background: #020617;
+  color: white;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 40px;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.8);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.resume-btn,
+.theme-btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #4f46e5;
+  color: white;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 40px;
+}
+
+/* ===== HERO ===== */
+.hero-title {
+  font-size: 48px;
+}
+
+.hero-text {
+  max-width: 600px;
+  margin: auto;
+  opacity: 0.8;
+}
+
+/* ===== SKILLS ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.skill-card {
+  padding: 25px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+  gap: 30px;
+}
+
+.project-card {
+  padding: 25px;
+  border-radius: 20px;
+  background: white;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #2563eb,
+    #06b6d4
+  );
+  color: white;
+}
+
+/* ===== CONTACT ===== */
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #4f46e5;
+}
+
+/* ===== MODAL ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  width: 85%;
+  height: 85vh;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.modal iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: #f1f5f9;
+}
+
+.download-btn,
+.close-btn {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.download-btn {
+  background: #4f46e5;
+  color: white;
+}
+
+.close-btn {
+  background: #ef4444;
+  color: white;
+}
+
+/* ===== SCROLL BAR ===== */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #4f46e5,
+    #2563eb,
+    #06b6d4
+  );
+  transform-origin: left;
+  z-index: 1000;
+}
